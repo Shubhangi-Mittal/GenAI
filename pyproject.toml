@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-analytics"
+version = "0.1.0"
+description = "Human-in-the-loop multi-agent analytics system with local-LLM-friendly RAG architecture."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "pydantic>=2.7.0",
+  "python-multipart>=0.0.9",
+  "numpy>=1.26.0",
+  "python-pptx>=1.0.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+

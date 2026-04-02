@@ -1,0 +1,18 @@
+{
+  "dataset_id": "customer_spend",
+  "title": "Customer Spend Analytics",
+  "business_goal": "Understand spend behavior, identify high-value cohorts, and recommend growth opportunities for leadership.",
+  "data_paths": [
+    "sample_data/customer_spend_notes.txt"
+  ],
+  "key_questions": [
+    "Which customers and cohorts contribute the most value?",
+    "Where are spend drop-offs concentrated?",
+    "What retention and upsell opportunities should leadership prioritize?"
+  ],
+  "target_audience": "Commercial leadership",
+  "checkpoint_policy": [
+    "after_initial_analysis",
+    "before_final_storyline"
+  ]
+}

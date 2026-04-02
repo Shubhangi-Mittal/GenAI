@@ -1,0 +1,18 @@
+{
+  "dataset_id": "ad_revenue",
+  "title": "Ad Revenue Analytics",
+  "business_goal": "Explain revenue changes, identify underperforming segments, and recommend actions for executive review.",
+  "data_paths": [
+    "sample_data/ad_revenue_notes.txt"
+  ],
+  "key_questions": [
+    "What are the strongest and weakest revenue drivers?",
+    "Which segments need executive attention?",
+    "What should be included in the board-facing narrative?"
+  ],
+  "target_audience": "Revenue leadership",
+  "checkpoint_policy": [
+    "after_initial_analysis",
+    "before_final_storyline"
+  ]
+}
